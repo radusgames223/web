@@ -1,0 +1,53 @@
+*{
+    font-family: Arial;
+}
+body{
+    margin: 0px 0px;
+}
+header{
+    padding: 0rem 10rem;
+    display: flex;
+    align-items: center; 
+    gap: 1rem;
+    background-color: #75DA60;
+}
+ul.menu{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+ul.menu li {
+    float: left;
+    background-color: #56C73E;
+}
+
+ul.menu li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+  }
+  
+ul.menu li a:hover {
+    background-color: #238F0C;
+}
+
+header img{
+    height: 40px;   /* pick a height that fits your header */
+    width: auto;    /* keep aspect ratio */
+    vertical-align: middle; /* align with text */
+    
+}
+
+main{
+    padding: 0rem 0rem;
+}
+
+section{
+    padding: 5rem 10rem;
+}
+
+#telefon{
+    background-color: #DBDBDB;
+}
